@@ -21,6 +21,11 @@
       "id": "moderator",
       "label": "Lyrica Mod",
       "color": "#FF5A36"
+    },
+    {
+      "id": "partner",
+      "label": "Lyrica Partner",
+      "color": "#FF2F92"
     }
   ],
   "players": {
@@ -36,6 +41,10 @@
     "8d09332f-67b4-4994-b459-7e150e8f40c7": {
       "name": "GCC",
       "role": "developer"
+    },
+    "28c017bc-74a8-496a-b620-7cffdd338f5a": {
+      "name": "Kaaomi",
+      "role": "partner"
     }
   }
 }
