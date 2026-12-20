@@ -20,12 +20,18 @@
     {
       "id": "moderator",
       "label": "Lyrica Mod",
-      "color": "#FF5A36"
+      "color": "#FF5A36",
+      "style": {
+        "place": "CARD"
+      }
     },
     {
       "id": "partner",
       "label": "Lyrica Partner",
-      "color": "#FF8FC0"
+      "color": "#FF8FC0",
+      "style": {
+        "place": "CARD"
+      }
     }
   ],
   "players": {
