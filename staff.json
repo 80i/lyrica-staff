@@ -6,6 +6,9 @@
       "color": "#BAFF00",
       "panel": true,
       "style": {
+        "opacity": 0.95,
+        "panelColor": "#12110F",
+        "corners": 2.0,
         "place": "CARD"
       }
     },
@@ -50,7 +53,8 @@
     },
     "28c017bc-74a8-496a-b620-7cffdd338f5a": {
       "name": "Kaaomi",
-      "role": "partner"
+      "role": "partner",
+      "panel": false
     }
   }
 }
