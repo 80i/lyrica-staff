@@ -6,7 +6,6 @@
       "color": "#BAFF00",
       "panel": true,
       "style": {
-        "opacity": 0.95,
         "panelColor": "#12110F",
         "corners": 2.0,
         "place": "CARD"
